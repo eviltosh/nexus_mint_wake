@@ -13,7 +13,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 
-DEFAULT_URL = "https://apexreader-yknmrt5cexmcn5lwsytpyw.streamlit.app/"
+DEFAULT_URL = "https://cyberpunknexusv1-kibkrafp4rymcfc9eo5c3b.streamlit.app/"
 STREAMLIT_URL = (os.environ.get("STREAMLIT_APP_URL") or "").strip() or DEFAULT_URL
 
 WAKE_BUTTON_XPATH = (
